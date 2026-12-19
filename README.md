@@ -2,7 +2,7 @@
 
 <img src="./assets/Samuel%20Joshua%20J.svg" alt="Samuel Joshua J" width="100%" />
 
-<p>Final-Year ECE (2027) · Chennai, India · National Hackathon 360° 3.0 Winner</p>
+<p>Final-Year ECE (2027) · Chennai, India · Open to embedded & software roles · National Hackathon 360° 3.0 Winner</p>
 
 <a href="https://samueljoshua.netlify.app/"><img height="34" src="https://img.shields.io/badge/PORTFOLIO-VIEW_SITE-F43F5E?style=for-the-badge&logo=netlify&logoColor=white&labelColor=0F172A" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/samuel-joshua-j-5491a72a9/"><img height="34" src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" alt="LinkedIn"/></a>
@@ -14,13 +14,13 @@
 
 ## About
 
-Final-year ECE student with hands-on experience in embedded firmware (Embedded C, STM32H750, FreeRTOS) and full-stack development (Node.js, FastAPI, LLM APIs).
+Final-year ECE student with hands-on experience in embedded firmware (Embedded C, STM32H750, FreeRTOS), RF hardware and full-stack development (Node.js, FastAPI, LLM APIs).
 
-I developed CubeSat ADCS firmware at **Harpy Aerospace**, and I build and deploy AI-powered projects end to end, including Career Compass and SatQuery. Currently exploring RTOS internals and real-time systems design.
+I developed CubeSat ADCS firmware at **Harpy Aerospace**, built a working LoRa RF direction finder for search and rescue, and deploy AI-powered projects end to end, including Career Compass and SatQuery. Currently exploring RTOS internals and real-time systems design.
 
 <div align="center">
 
-| 🛰️ **CubeSat firmware** | 🏆 **Hackathon winner** | 🌐 **AI projects, live** | ✅ **90% accuracy** |
+| 🛰️ **CubeSat firmware** | 🏆 **Hackathon winner** | 🌐 **AI projects, live** | ✅ **90% sorting accuracy** |
 |:--:|:--:|:--:|:--:|
 | STM32H750 · FreeRTOS | National Hackathon 360° 3.0 | Career Compass · SatQuery | Paper Sage sorting system |
 
@@ -31,7 +31,8 @@ I developed CubeSat ADCS firmware at **Harpy Aerospace**, and I build and deploy
 | | |
 |:--|:--|
 | **Languages** | `Python` `C` `C++` `Embedded C` `JavaScript` `TypeScript` |
-| **Embedded / RTOS** | `STM32H750` `STM32 HAL` `FreeRTOS` `Arduino Uno` `ESP32` `I2C` `SPI` `Unity (C unit testing)` |
+| **Embedded / RTOS** | `STM32H750` `STM32F411` `STM32 HAL` `FreeRTOS` `Arduino Uno` `ESP32` `I2C` `SPI` `Unity (C unit testing)` |
+| **RF & Hardware** | `LoRa (SX127x)` `Yagi Antennas` `RSSI/SNR Processing` `Direction Finding` |
 | **Backend & APIs** | `Node.js` `Express` `FastAPI` `REST APIs` `Pydantic` `LLM APIs (Gemini, Groq)` |
 | **Frontend** | `HTML` `CSS` `JavaScript` `React` `Tailwind CSS` `Leaflet` |
 | **Tools & Platforms** | `Git / GitHub` `STM32CubeIDE` `Vercel` `Render` `Netlify` |
@@ -88,11 +89,11 @@ Natural-language search and Q&A over satellite imagery. FastAPI backend and Leaf
 <td width="50%" valign="top">
 
 ### 📡 RF Direction Finder
-Capstone project: ML-based direction-of-arrival estimation for a multi-antenna RF beacon locator, compared against a MUSIC baseline.
+Portable 866 MHz LoRa direction finder for search and rescue. Four Yagi antennas and four RFM95W receivers on an STM32 Black Pill estimate a beacon's bearing using RSSI/SNR vector processing with compass fusion, and report it on an OLED, a stepper needle, Bluetooth and CSV. ML and MUSIC comparison is done offline.
 
-`DOA Estimation` `MUSIC` `MLP` `RF`
+`STM32` `LoRa` `Embedded C` `RF` `DOA`
 
-![Status](https://img.shields.io/badge/Status-In_Progress-F59E0B?style=flat-square)
+[📦 Code & Demo](https://github.com/Samdcruzzz/RF_Search-and-Rescue)
 
 </td>
 </tr>
