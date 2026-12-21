@@ -66,28 +66,6 @@ B-dot detumbling, magnetorquer control and FreeRTOS state management on STM32H75
 </td>
 <td width="50%" valign="top">
 
-### 🧭 Career Compass
-AI career guidance platform for Tamil Nadu 12th-graders. Covers all 38 districts, with LLM-generated college and career recommendations and a multi-model fallback chain.
-
-`Node.js` `Express` `LLM API`
-
-[🔗 Live Demo](https://career-compass-s6l5.onrender.com/) · [📦 Code](https://github.com/Samdcruzzz/Career-Compass)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌌 SatQuery
-Natural-language search and Q&A over satellite imagery. FastAPI backend and Leaflet map over a 90-image geotagged dataset, using the ISRO Bhoonidhi API and Gemini vision. Deployed on Vercel.
-
-`FastAPI` `Leaflet` `Gemini` `Pydantic`
-
-[📦 Code](https://github.com/Samdcruzzz/SatQuery)
-
-</td>
-<td width="50%" valign="top">
-
 ### 📡 RF Direction Finder
 Portable 866 MHz LoRa direction finder for search and rescue. Four Yagi antennas and four RFM95W receivers on an STM32 Black Pill estimate a beacon's bearing using RSSI/SNR vector processing with compass fusion, and report it on an OLED, a stepper needle, Bluetooth and CSV. ML and MUSIC comparison is done offline.
 
@@ -106,6 +84,28 @@ Automated paper sorter on an Arduino Uno with colour, IR, moisture and ultrasoni
 **🥇 National Hackathon 360° 3.0 Winner**
 
 [📦 Code](https://github.com/Samdcruzzz/Paper-Sage)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧭 Career Compass
+AI career guidance platform for Tamil Nadu 12th-graders. Covers all 38 districts, with LLM-generated college and career recommendations and a multi-model fallback chain.
+
+`Node.js` `Express` `LLM API`
+
+[🔗 Live Demo](https://career-compass-s6l5.onrender.com/) · [📦 Code](https://github.com/Samdcruzzz/Career-Compass)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌌 SatQuery
+Natural-language search and Q&A over satellite imagery. FastAPI backend and Leaflet map over a 90-image geotagged dataset, using the ISRO Bhoonidhi API and Gemini vision. Deployed on Vercel.
+
+`FastAPI` `Leaflet` `Gemini` `Pydantic`
+
+[📦 Code](https://github.com/Samdcruzzz/SatQuery)
 
 </td>
 <td width="50%" valign="top">
